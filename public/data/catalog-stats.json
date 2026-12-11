@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T20:44:19.859Z",
+  "generated_at": "2026-12-11T21:51:39.333Z",
   "local_curated": 34,
-  "uk_official_active": 2200,
-  "total_distinct": 2234,
-  "uk_api_pages": 88,
+  "uk_official_active": 2213,
+  "total_distinct": 2247,
+  "uk_api_pages": 89,
   "uk_requirement": "british_citizen_or_uk_resident",
   "signature_delivery_claims": "none"
 }
